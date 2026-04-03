@@ -1,0 +1,34 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+.container {
+display: grid;
+grid-template-columns: 300px 1fr 500px;
+grid-template-rows: 100px 1fr 100px;
+grid-template-areas:
+"header header header"
+"sidebar content sidebar1"
+"footer footer footer";
+height: 100vh;
+}
+.header {
+grid-area: header;
+}
+.sidebar {
+grid-area: sidebar;
+background: #34495e;
+color: #fff;
+}
+.content {
+grid-area: content;
+padding: 20px;
+background:#ecf0f1;
+}
+.footer {
+grid-area: footer;
+background: #2c3e50;
+color: #fff;
+}
